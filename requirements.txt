@@ -1,2 +1,15 @@
-Flask>=3.0
-gunicorn
+動物對對對（Render 部署版）
+
+本版本使用 Flask 後端、HTML 前端，適用於 Render + Gunicorn。
+
+Render 設定：
+- Root Directory：animal_game（若 Render 直接從 ZIP 解壓後部署此資料夾）
+- Build Command：pip install -r requirements.txt
+- Start Command：gunicorn app:app
+
+本機執行：
+1. python -m pip install -r requirements.txt
+2. python app.py
+3. 瀏覽器開啟 http://127.0.0.1:8000
+
+目前專案圖片與遊戲程式配置為 34 張卡：15 種動物各 2 張，以及「再翻一次」和「休息一回合」各 2 張。
